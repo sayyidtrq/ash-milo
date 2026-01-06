@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+apps readme file
 
-## Getting Started
+WebApp for dating my gf
 
-First, run the development server:
+aktor:
+- user (nana , calon apcar sayyid)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+fitur :
+- Login Page - Simple authentication dengan credentials yang udah ada
+- Memory Gallery - Carousel/grid foto-foto kalian berdua dengan captions
+- Timeline - Story perjalanan hubungan dari awal kenal sampai sekarang
+- Reasons Page - List alasan kenapa kamu suka sama dia (animated reveals)
+- The Question Page - Halaman utama dengan pertanyaan "Mau jadi pacar aku?" + tombol jawaban
+- Celebration Page - Konfetti & message sweet kalau dia klik "Ya"
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+use case :
+1. Nana Login
+   - Input email & password
+   - Redirect ke welcome page
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2. Explore Memories
+   - Browse foto-foto
+   - Baca captions/stories
+   - Navigate timeline
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. Read Love Reasons
+   - Scroll/click untuk reveal reasons satu-satu
+   - Animasi yang engaging
 
-## Learn More
+4. Answer The Question
+   - Tombol "Ya" dan "Mungkin Nanti" (jangan kasih tombol "Tidak" 😄) , kalau nana pencet tidak maka dia akan ngasi form itu terus menerus
+   - Submit answer
 
-To learn more about Next.js, take a look at the following resources:
+5. Celebration
+   - Lihat celebration page
+   - Option download certificate/screenshot
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+user flow :
+Login → Welcome/Intro → 
+  ↓
+Choose Path:
+  → Memory Gallery → Timeline → Reasons → The Question
+  or
+  → Direct Navigation via Navbar
+  ↓
+The Question Page (main goal)
+  ↓
+[Ya] → Celebration 🎉
+[Mungkin Nanti] → Redirect ke Reasons page lagi 😅
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+tech stack :
+- Frontend: React.js + Tailwind CSS
+- so far biar gausa deploy server make mock aja smeuanya di frontend, jadi buat folder data di src
+- Deployment: Vercel/Netlify
+- Animations: Framer Motion/GSAP
+- State Management: React Context API
+- UI/UX yang unik 
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+breakdown :
+- pertanyannya :
+ - Soo after everything we`ve been through
+ - Every hour and minute we`ve spent together
+ - All the laughter , jokes , and memories we`ve created
+ - I know things will get tough sometimes
+ - But I promise to always be there for you
+ - To support you , to care for you , and to love you 
+ - So , what do you say?
+ - Will you be my girlfriend?
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+ 
